@@ -17,7 +17,7 @@ The proposed framework introduces a unified reliability-guided approach that use
 
 The following diagram illustrates the complete PN-Fuse pipeline, highlighting the adaptive RCAC routing mechanism:
 
-<img src="Thesis_Plots/framework_overview.png" alt="PN-Fuse Architecture and Routing Pipeline" width="700"/>
+<img src="Thesis_Plots/framework_overview.png" alt="PN-Fuse Architecture and Routing Pipeline" width="500"/>
 
 <p align="center"><i>Figure: PN-Fuse framework with NRFR, RLCG, and RCAC routing (rich vs. cheap path).</i></p>
 
