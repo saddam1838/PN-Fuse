@@ -1,0 +1,32 @@
+project:
+  name: "PN-Fuse-Thesis"
+  base_dir: "/workspace/Thesis"
+  data_dir: "/workspace/Thesis/DataSets"
+  results_dir: "/workspace/Thesis/Code/PN-Fuse/Results"
+
+model:
+  name: "pnfuse"
+  ablation: "Full"
+  seed: 42
+
+paths:
+  train_ir: "../../DataSets/Training_Dataset/MSRS/ir"
+  train_vis: "../../DataSets/Training_Dataset/MSRS/vis"
+  train_h5: "../../DataSets/Training_Dataset/MSRS/MSRS_train_imgsize_128_stride_200.h5"
+  test_root: "../../DataSets/Test_Datasets"
+
+training:
+  epochs: 120
+  epoch_gap: 40
+  batch_size: 4
+  lr: 1.0e-4
+  weight_decay: 0.0
+  optim_step: 20
+  optim_gamma: 0.5
+  clip_grad_norm: 0.01
+
+loss:
+  alpha1: 1.0
+  alpha3: 1.0
+  lambda1: 5.0
+  lambda2: 5.0

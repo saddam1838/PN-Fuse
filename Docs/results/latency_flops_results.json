@@ -1,0 +1,42 @@
+{
+  "latency_256x256": {
+    "size": "256x256",
+    "H": 256,
+    "W": 256,
+    "pnfuse_ms": 283.372,
+    "sdfuse_ms": 317.477,
+    "pnfuse_rich_ms": 288.917,
+    "pnfuse_cheap_ms": 279.478,
+    "speedup_vs_sdfuse_pct": 10.74,
+    "rich_cheap_ratio": 1.03
+  },
+  "latency_512x512": {
+    "size": "512x512",
+    "H": 512,
+    "W": 512,
+    "pnfuse_ms": 1112.777,
+    "sdfuse_ms": 1268.77,
+    "pnfuse_rich_ms": 1153.271,
+    "pnfuse_cheap_ms": 1112.883,
+    "speedup_vs_sdfuse_pct": 12.29,
+    "rich_cheap_ratio": 1.04
+  },
+  "latency_720x960": {
+    "size": "720x960",
+    "H": 720,
+    "W": 960,
+    "pnfuse_ms": 3042.383,
+    "sdfuse_ms": 3509.568,
+    "pnfuse_rich_ms": 3124.138,
+    "pnfuse_cheap_ms": 3048.435,
+    "speedup_vs_sdfuse_pct": 13.31,
+    "rich_cheap_ratio": 1.02
+  },
+  "flops_256x256": {
+    "pnfuse_gflops": 118.997,
+    "pnfuse_params_M": 1.014,
+    "sdfuse_gflops": 130.149,
+    "sdfuse_params_M": 1.081,
+    "flops_reduction_pct": 8.57
+  }
+}
