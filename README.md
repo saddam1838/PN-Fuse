@@ -1,5 +1,6 @@
 # PN-Fuse: Noise-Reliability-Coupled Adaptive Computation for Robust and Efficient Infrared-Visible Image Fusion
 
+---
 ## 📌 Overview
 
 PN-Fuse is an infrared-visible image fusion framework designed to improve robustness under degraded input conditions while reducing unnecessary computational overhead.
