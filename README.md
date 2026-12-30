@@ -17,7 +17,9 @@ The proposed framework introduces a unified reliability-guided approach that use
 
 The following diagram illustrates the complete PN-Fuse pipeline, highlighting the adaptive RCAC routing mechanism:
 
-![PN-Fuse Architecture and Routing Pipeline](Thesis_Plots/framework_overview.png)
+<img src="Thesis_Plots/framework_overview.png" alt="PN-Fuse Architecture and Routing Pipeline" width="700"/>
+
+<p align="center"><i>Figure: PN-Fuse framework with NRFR, RLCG, and RCAC routing (rich vs. cheap path).</i></p>
 
 PN-Fuse consists of three principal components:
 
@@ -287,28 +289,28 @@ bash run_all.sh
 
 Selected experimental visualizations are rendered below from the `Thesis_Plots/` directory.
 
-### Architecture Overview
-![PN-Fuse Architecture and Routing Pipeline](Thesis_Plots/framework_overview.png)
-*Complete PN-Fuse pipeline with RCAC routing.*
-
 ### Routing Distribution
-![Routing Distribution](Thesis_Plots/1_routing_distribution.png)
+<img src="Thesis_Plots/1_routing_distribution.png" alt="Routing Distribution" width="900"/>
+
 *Adaptive routing decisions across datasets.*
 
 ### Quality Distribution
-![Quality Distribution](Thesis_Plots/2_q_pair_distributions.png)
+<img src="Thesis_Plots/2_q_pair_distributions.png" alt="Quality Distribution" width="900"/>
+
 *Reliability score ($q^{pair}$) histograms per dataset.*
 
 ### Latency Comparison
-![Latency Comparison](Thesis_Plots/1_latency_comparison.png)
+<img src="Thesis_Plots/1_latency_comparison.png" alt="Latency Comparison" width="900"/>
+
 *End-to-end computational latency comparison.*
 
 ### Qualitative Fusion Comparison
+
 **MSRS Dataset:**
-![MSRS Qualitative Comparison](Thesis_Plots/qualitative/MSRS_comparison.png)
+<img src="Thesis_Plots/qualitative/MSRS_comparison.png" alt="MSRS Qualitative Comparison" width="1000"/>
 
 **MRLL Dataset:**
-![MRLL Qualitative Comparison](Thesis_Plots/qualitative/MRLL_comparison.png)
+<img src="Thesis_Plots/qualitative/MRLL_comparison.png" alt="MRLL Qualitative Comparison" width="1000"/>
 
 *Additional qualitative comparisons for TNO, RoadScene, M3FD, and LLVIP are available in the `Thesis_Plots/qualitative/` directory.*
 
@@ -353,7 +355,6 @@ git lfs pull
 **Solution:** The codebase includes a fix that squeezes tensors to 2D `[H, W]` before computing spatial gradients.
 
 ---
-
 
 ### SFDFuse Baseline Citation
 
