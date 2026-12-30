@@ -1,15 +1,6 @@
 # PN-Fuse: Noise-Reliability-Coupled Adaptive Computation for Robust and Efficient Infrared-Visible Image Fusion
 
-**Author:** Muhammad Saddam Hussain  
-**Degree:** Master of Science in Artificial Intelligence  
-**Department:** Department of Computer Science, Faculty of Computer Science  
-**University:** COMSATS University Islamabad, Islamabad Campus, Pakistan  
-**Supervisor:** Prof. Dr. Farhana Jabeen (Tenured Professor, Department of Computer Science)  
-**Term:** Fall 2026  
-**Hardware Used:** NVIDIA GeForce RTX 3090 (24 GB VRAM)  
-
 ---
-
 ## 📌 Overview
 
 PN-Fuse is an infrared-visible image fusion framework designed to improve robustness under degraded input conditions while reducing unnecessary computational overhead.
